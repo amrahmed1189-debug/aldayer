@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>افتتاح فرع الداير بني مالك</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Cairo',sans-serif;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    color:#fff;
+    overflow-x:hidden;
+    padding:25px;
+}
+
+/* خلفية متحركة */
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%,rgba(255,255,255,.08),transparent 25%),
+    radial-gradient(circle at 80% 30%,rgba(255,255,255,.06),transparent 20%),
+    radial-gradient(circle at 50% 80%,rgba(255,255,255,.05),transparent 20%);
+    animation:bgMove 12s infinite alternate ease-in-out;
+    z-index:-1;
+}
+
+@keyframes bgMove{
+    from{
+        transform:scale(1) translateY(0);
+    }
+    to{
+        transform:scale(1.1) translateY(-20px);
+    }
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+
+/* الهيدر */
+.header{
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+    border-radius:30px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(34,197,94,.5);
+    animation:fadeDown 1s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+.header::before{
+    content:"🎉";
+    position:absolute;
+    font-size:140px;
+    opacity:.12;
+    top:-20px;
+    left:20px;
+    animation:rotate 10s linear infinite;
+}
+
+.header h1{
+    font-size:42px;
+    font-weight:900;
+    margin-bottom:15px;
+    animation:pulse 2s infinite;
+}
+
+.header p{
+    font-size:22px;
+}
+
+@keyframes rotate{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.05);}
+    100%{transform:scale(1);}
+}
+
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* الصناديق */
+.box{
+    margin-top:30px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:25px;
+    padding:30px;
+    backdrop-filter:blur(8px);
+    animation:fadeUp 1.5s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.box h2{
+    font-size:30px;
+    margin-bottom:20px;
+    color:#4ade80;
+}
+
+.box p{
+    font-size:20px;
+    line-height:2;
+}
+
+/* الكروت */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.05));
+    border-radius:25px;
+    padding:30px;
+    position:relative;
+    overflow:hidden;
+    transition:.5s;
+    border:1px solid rgba(255,255,255,.15);
+    animation:fadeUp 2s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 25px rgba(34,197,94,.5);
+}
+
+.card::before{
+    content:"✨";
+    position:absolute;
+    top:-10px;
+    left:-10px;
+    font-size:100px;
+    opacity:.08;
+}
+
+.card h3{
+    color:#4ade80;
+    margin-bottom:18px;
+    font-size:28px;
+}
+
+.card p{
+    font-size:19px;
+    margin:10px 0;
+}
+
+/* المواعيد */
+.schedule{
+    margin-top:30px;
+    background:linear-gradient(135deg,#0f766e,#115e59);
+    border-radius:25px;
+    padding:30px;
+    animation:fadeUp 2.5s ease;
+}
+
+.schedule h2{
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.schedule p{
+    font-size:20px;
+    line-height:2;
+}
+
+/* الزر */
+.location{
+    text-align:center;
+    margin-top:35px;
+}
+
+.location a{
+    display:inline-block;
+    text-decoration:none;
+    color:#fff;
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+    padding:18px 40px;
+    border-radius:60px;
+    font-size:24px;
+    font-weight:bold;
+    transition:.4s;
+    animation:pulse 2s infinite;
+}
+
+.location a:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px rgba(34,197,94,.6);
+}
+
+/* الفوتر */
+.footer{
+    text-align:center;
+    margin-top:40px;
+    font-size:24px;
+    color:#ddd;
+    animation:fadeUp 3s ease;
+}
+
+.highlight{
+    color:#facc15;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- الهيدر -->
+    <div class="header">
+        <h1>🎊 افتتاح فرع الداير بني مالك 🎊</h1>
+        <p>
+            الطريق العام - المملكة العربية السعودية
+        </p>
+    </div>
+
+    <!-- بيانات الافتتاح -->
+    <div class="box">
+        <h2>📢 إعلان الافتتاح</h2>
+
+        <p>
+            نحيط علم سيادتكم بأنه تم بحمد الله تعالى افتتاح فرع
+            <span class="highlight">
+                الداير بني مالك - الطريق العام
+            </span>
+            بالمملكة العربية السعودية
+        </p>
+
+        <p>
+            🏢 كود الفرع:
+            <span class="highlight">1483</span>
+        </p>
+
+        <p>
+            📅 تاريخ الافتتاح:
+            <span class="highlight">14 / 5 / 2026</span>
+        </p>
+
+        <p>
+            ✨ سائلين المولى عز وجل دوام التوفيق والنجاح ✨
+        </p>
+    </div>
+
+    <!-- بيانات الإدارة -->
+    <div class="cards">
+
+        <!-- المدير -->
+        <div class="card">
+            <h3>👔 مدير الفرع</h3>
+
+            <p>👤 محمد حمدى غانم</p>
+            <p>🆔 الرقم الوظيفي: 5920</p>
+            <p>📞 00966542039762</p>
+        </div>
+
+        <!-- المشرف -->
+        <div class="card">
+            <h3>⭐ مشرف الفرع</h3>
+
+            <p>👤 عمرو عبدالمنصف الريفى</p>
+            <p>🆔 الرقم الوظيفي: 7531</p>
+            <p>📞 00966598075910</p>
+        </div>
+
+    </div>
+
+    <!-- بيانات الفرع -->
+    <div class="box">
+        <h2>📍 عنوان الفرع</h2>
+
+        <p>
+            الداير بني مالك - الطريق العام - جازان
+        </p>
+    </div>
+
+    <!-- مواعيد العمل -->
+    <div class="schedule">
+        <h2>🕒 مواعيد العمل</h2>
+
+        <p>
+            📌 من السبت إلى الخميس:
+            <br>
+            من الساعة 8:00 صباحاً حتى الساعة 1:00 بعد منتصف الليل
+        </p>
+
+        <p>
+            📌 يوم الجمعة:
+            <br>
+            من الساعة 1:00 ظهراً حتى الساعة 1:00 بعد منتصف الليل
+        </p>
+    </div>
+
+    <!-- الموقع -->
+    <div class="location">
+        <a href="https://maps.app.goo.gl/sCdvHcNLkJcJ6trV7?g_st=ic" target="_blank">
+            📍 اضغط هنا للوصول إلى موقع الفرع
+        </a>
+    </div>
+
+    <!-- الفوتر -->
+    <div class="footer">
+        🌟 والله ولي التوفيق 🌟
+    </div>
+
+</div>
+
+</body>
+</html>
